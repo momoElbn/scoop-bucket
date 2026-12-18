@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/momoElbn/vramless/releases/download/v0.2.0/vramless_0.2.0_windows_amd64.zip",
+            "bin": [
+                "vramless.exe"
+            ],
+            "hash": "9335b12a8fa376708106977567e0cf1a75dcfa1cde2814c02fd8cc0bf7bb2aa9"
+        },
+        "arm64": {
+            "url": "https://github.com/momoElbn/vramless/releases/download/v0.2.0/vramless_0.2.0_windows_arm64.zip",
+            "bin": [
+                "vramless.exe"
+            ],
+            "hash": "8c420ff691317e5ef1c1f12eefda4e56497c1eb13924984adfb4a9533751a6a5"
+        }
+    },
+    "homepage": "https://vramless.com",
+    "license": "Apache-2.0",
+    "description": "Big models, your cloud, zero idle cost: a scale-to-zero GPU endpoint in your own AWS account for coding agents"
+}
