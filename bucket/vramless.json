@@ -1,19 +1,19 @@
 {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/momoElbn/vramless/releases/download/v0.2.2/vramless_0.2.2_windows_amd64.zip",
+            "url": "https://github.com/momoElbn/vramless/releases/download/v0.2.3/vramless_0.2.3_windows_amd64.zip",
             "bin": [
                 "vramless.exe"
             ],
-            "hash": "64d8ff0bf4bb3c35e077dfe679e3aa634df7e941535f74b0b8f19ceee6307d68"
+            "hash": "e714b90e6e1ef92a23abe4d5586a119ce8ab2f5c9f66da93449d43a8ea441d9f"
         },
         "arm64": {
-            "url": "https://github.com/momoElbn/vramless/releases/download/v0.2.2/vramless_0.2.2_windows_arm64.zip",
+            "url": "https://github.com/momoElbn/vramless/releases/download/v0.2.3/vramless_0.2.3_windows_arm64.zip",
             "bin": [
                 "vramless.exe"
             ],
-            "hash": "ed85622ad9dce4c4d32399498e99890ee3d9d2556a556cee8608760bfd12a991"
+            "hash": "546ce8fde3df2154dc577d0dec1c98ce4590bd5ab4c780293508ee18628c8002"
         }
     },
     "homepage": "https://vramless.com",
