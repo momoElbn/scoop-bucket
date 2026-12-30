@@ -1,22 +1,30 @@
 {
-    "version": "0.5.8",
+    "version": "0.6.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/momoElbn/vramless/releases/download/v0.5.8/vramless_0.5.8_windows_amd64.zip",
+            "url": "https://github.com/momoElbn/vramless/releases/download/v0.6.0/vramless_0.6.0_windows_amd64.zip",
             "bin": [
+                "vramless-app.exe",
                 "vramless.exe"
             ],
-            "hash": "efc29590bebd48f2c37c19780eb1cc0905cc4bb95ad1e887549ec1f912237b07"
+            "hash": "92ef2a8afef64247aaaa8f6279dc1f909c88b576a16b6fdddd6197baae426c8b"
         },
         "arm64": {
-            "url": "https://github.com/momoElbn/vramless/releases/download/v0.5.8/vramless_0.5.8_windows_arm64.zip",
+            "url": "https://github.com/momoElbn/vramless/releases/download/v0.6.0/vramless_0.6.0_windows_arm64.zip",
             "bin": [
+                "vramless-app.exe",
                 "vramless.exe"
             ],
-            "hash": "6ab473c9cd92d1683bddc962eca9bd5e528e18a70be48c76ff4d701c42c5333e"
+            "hash": "733acd310d6790d4f8fb88c114ab7fe9ef52ca5eedcd6045eb34480c216a4326"
         }
     },
     "homepage": "https://vramless.com",
     "license": "Apache-2.0",
-    "description": "Big models, your cloud, zero idle cost: a scale-to-zero GPU endpoint in your own AWS account for coding agents"
+    "description": "Big models, your cloud, zero idle cost: a scale-to-zero GPU endpoint in your own AWS account for coding agents",
+    "shortcuts": [
+        [
+            "vramless-app.exe",
+            "Vramless"
+        ]
+    ]
 }
